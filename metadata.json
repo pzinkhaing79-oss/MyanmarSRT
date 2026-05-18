@@ -1,0 +1,8 @@
+{
+  "name": "Hazel SRT File: Pro Media Translator",
+  "description": "Professional AI-powered SRT subtitle translator with conversational Burmese optimization and live progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

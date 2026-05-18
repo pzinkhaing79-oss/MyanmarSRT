@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;700&family=Noto+Serif+Myanmar:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Myanmar", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Noto Serif Myanmar", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-hazel-primary: #d4af37;
+  --color-hazel-secondary: #94a3b8;
+  --color-hazel-success: #10b981;
+  --color-hazel-bg: #0f1115;
+  --color-hazel-panel: #1a1d24;
+  --color-hazel-text: #e2e8f0;
+  --color-hazel-border: #2d3748;
+  --color-hazel-box: #111318;
+}
+
+@layer base {
+  body {
+    @apply bg-hazel-bg text-hazel-text antialiased;
+  }
+}
+
+@layer components {
+  .pro-card {
+    @apply bg-hazel-panel border border-hazel-border rounded-xl shadow-2xl overflow-hidden;
+  }
+  
+  .pro-input {
+    @apply w-full bg-hazel-box border border-hazel-border rounded-lg px-4 py-3 text-sm transition-all focus:ring-2 focus:ring-hazel-primary/20 focus:border-hazel-primary outline-none;
+  }
+
+  .btn-pro {
+    @apply flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg font-semibold text-sm transition-all active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+}
